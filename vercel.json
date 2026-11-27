@@ -2,5 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm run build",
   "framework": null,
-  "installCommand": "npm ci"
+  "installCommand": "npm ci",
+  "build": {
+    "env": {
+      "VERCEL": "1",
+      "DANGEROUSLY_DEPLOY_VULNERABLE_TANSTACK_START_XSS": "1"
+    }
+  }
 }
