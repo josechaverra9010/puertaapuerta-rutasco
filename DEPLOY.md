@@ -26,11 +26,16 @@ El código vive en GitHub. Clona y trabaja desde `main`.
 
 ## 4. Frontend en Vercel
 
-1. Importa el mismo repo en [vercel.com](https://vercel.com).
-2. **Environment variables** (Production):
-   - `VITE_API_URL` = URL del API en Render (sin `/` final).
-   - `VERCEL` = `1` (activa preset Nitro en build).
-3. Deploy. Build: `npm run build`.
+**Producción actual:** [https://puertaapuerta-rutasco.vercel.app](https://puertaapuerta-rutasco.vercel.app)  
+**Repo:** [github.com/josechaverra9010/puertaapuerta-rutasco](https://github.com/josechaverra9010/puertaapuerta-rutasco)
+
+> El **backend PHP + MySQL no puede correr en Vercel** (solo el frontend TanStack Start). La API va en **Render** (Docker) u otro host con PHP.
+
+1. Importa el repo en [vercel.com](https://vercel.com) o usa `npx vercel deploy --prod`.
+2. **Environment variables** (Production) — obligatorio para login/viajes:
+   - `VITE_API_URL` = URL del API en Render (sin `/` final), ej. `https://rutasco-api.onrender.com`.
+   - `VERCEL` = `1` (ya va en `vercel.json` para el build).
+3. Tras cambiar `VITE_API_URL`, **vuelve a desplegar** (el valor se embebe en el build).
 
 ## 5. Probar
 
