@@ -1,0 +1,15 @@
+{
+  "name": "rutasco/api",
+  "description": "RutasCo API — Web Push (VAPID)",
+  "require": {
+    "php": ">=8.2",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "ext-openssl": "*",
+    "minishlink/web-push": "^9.0"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

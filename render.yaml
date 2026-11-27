@@ -1,0 +1,31 @@
+# API PHP + MySQL. Conecta una base MySQL (Render, PlanetScale, Railway, etc.)
+# y define DB_* en el dashboard de Render.
+services:
+  - type: web
+    name: rutasco-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
+      - key: OPERATOR_PHONE
+        sync: false
+      - key: CRON_SECRET
+        generateValue: true
+      - key: VAPID_PUBLIC_KEY
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false
+      - key: VAPID_SUBJECT
+        value: mailto:operador@rutasco.app
