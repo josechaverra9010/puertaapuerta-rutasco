@@ -20,7 +20,9 @@ El código vive en GitHub. Clona y trabaja desde `main`.
 
 ## 3. API en Render
 
-1. [render.com](https://render.com) → **New** → **Blueprint** → conecta el repo y usa `render.yaml`.
+**Atajo:** [Deploy blueprint en Render](https://render.com/deploy?repo=https://github.com/josechaverra9010/puertaapuerta-rutasco) (usa `render.yaml` del repo).
+
+1. O bien [render.com](https://render.com) → **New** → **Blueprint** → conecta el repo.
 2. Rellena variables `DB_*` y `CORS_ORIGIN` = URL de tu frontend en Vercel (ej. `https://tu-app.vercel.app`).
 3. Anota la URL del servicio (ej. `https://rutasco-api.onrender.com`). Las rutas van en la raíz (`/auth/login`, `/trips`, …).
 
